@@ -112,9 +112,9 @@ public class TaskManagementServiceImpl implements TaskManagementService {
         Long start = request.getStartDate();
         Long end = request.getEndDate();
         List<TaskManagement> filteredTasks = tasks.stream()
-                .filter(task -> {
-                    return true;
-                })
+//                .filter(task -> {
+//                    return true;
+//                })
                 // .filter(task -> task.getStatus() != TaskStatus.CANCELLED)
                 .filter(task -> task.getTaskDeadlineTime() != null)
                 .filter(task ->
